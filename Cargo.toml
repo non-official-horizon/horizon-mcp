@@ -1,0 +1,10 @@
+[package]
+name = "horizon-mcp"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.95"
+description = "Shared Model Context Protocol implementation for Horizon"
+
+[dependencies]
+serde_json = "1"

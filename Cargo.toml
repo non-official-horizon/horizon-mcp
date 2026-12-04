@@ -8,3 +8,6 @@ description = "Shared Model Context Protocol implementation for Horizon"
 
 [dependencies]
 serde_json = "1"
+
+# This crate also builds outside the Horizon workspace.
+[lints]
